@@ -17,18 +17,18 @@
 # Implementations
 
 * Browsers
-** Chrome 45
-** Firefox 43
+ * Chrome 45
+ * Firefox 43
 * CDNs
-** [BootstrapCDN](https://www.bootstrapcdn.com/)
-** [jsDelivr](http://jsdelivr.com/)
+ * [BootstrapCDN](https://www.bootstrapcdn.com/)
+ * [jsDelivr](http://jsdelivr.com/)
 * Frameworks and tools
-** [Broccoli](https://github.com/jonathanKingston/broccoli-sri-hash)
-** [Ember.js](https://github.com/jonathanKingston/ember-cli-sri)
-** [Node.js](https://github.com/neftaly/npm-sri-toolbox)
-** [SRIHash.org](https://srihash.org/)
+ * [Broccoli](https://github.com/jonathanKingston/broccoli-sri-hash)
+ * [Ember.js](https://github.com/jonathanKingston/ember-cli-sri)
+ * [Node.js](https://github.com/neftaly/npm-sri-toolbox)
+ * [SRIHash.org](https://srihash.org/)
 * Sites
-** [GitHub](https://github.com)
+ * [GitHub](https://github.com)
 
 # Other groups
 
