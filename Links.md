@@ -1,0 +1,35 @@
+# Articles
+
+* [CloudFlare](https://blog.cloudflare.com/an-introduction-to-javascript-based-ddos/)
+* [GitHub Engineering](http://githubengineering.com/subresource-integrity/)
+* [Heise Online](http://www.heise.de/newsticker/meldung/Chrome-und-Firefox-wollen-gefaehrliche-Skripte-blocken-2679098.html)
+* [MDN](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity)
+* [Mozilla Hacks](https://hacks.mozilla.org/2015/09/subresource-integrity-in-firefox-43/)
+* [The Register](http://www.theregister.co.uk/2015/06/04/new_firefox_chrome_sri_script_whip_to_foil_maninthemiddle_diddle/)
+
+# Presentations
+
+* [AusCERT](https://conference.auscert.org.au/francois-marier) (Gold Coast, Australia)
+* [Libre Software Meetings](https://2015.rmll.info/securite-et-vie-privee-sur-le-web-en-2015?lang=en) (Beauvais, France)
+* [OWASP AppSec EU](http://owaspappseceurope2015.sched.org/event/7f6fec6cdd4c41c6ed1d7b1e634aa054?iframe=no&w=&sidebar=no&bg=no) (Amsterdam, Netherlands)
+* [OWASP New Zealand Day](https://www.owasp.org/index.php/OWASP_New_Zealand_Day_2015) (Auckland, New Zealand)
+
+# Implementations
+
+* Browsers
+** Chrome 45
+** Firefox 43
+* CDNs
+** [BootstrapCDN](https://www.bootstrapcdn.com/)
+** [jsDelivr](http://jsdelivr.com/)
+* Frameworks and tools
+** [Broccoli](https://github.com/jonathanKingston/broccoli-sri-hash)
+** [Ember.js](https://github.com/jonathanKingston/ember-cli-sri)
+** [Node.js](https://github.com/neftaly/npm-sri-toolbox)
+** [SRIHash.org](https://srihash.org/)
+* Sites
+** [GitHub](https://github.com)
+
+# Other groups
+
+* [W3C Privacy Interest Group](https://lists.w3.org/Archives/Public/public-privacy/2015AprJun/0023.html)
