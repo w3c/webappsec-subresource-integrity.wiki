@@ -33,3 +33,7 @@
 # Other groups
 
 * [W3C Privacy Interest Group](https://lists.w3.org/Archives/Public/public-privacy/2015AprJun/0023.html)
+
+# Test suite
+
+* [W3C Web Platform tests](http://w3c-test.org/subresource-integrity/subresource-integrity.html)
