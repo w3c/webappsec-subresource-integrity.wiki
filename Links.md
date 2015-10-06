@@ -3,6 +3,7 @@
 * [CloudFlare](https://blog.cloudflare.com/an-introduction-to-javascript-based-ddos/)
 * [GitHub Engineering](http://githubengineering.com/subresource-integrity/)
 * [Heise Online](http://www.heise.de/newsticker/meldung/Chrome-und-Firefox-wollen-gefaehrliche-Skripte-blocken-2679098.html)
+* [jsDelivr](http://blog.jsdelivr.com/2015/10/new-website-and-sri-support.html)
 * [MDN](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity)
 * [Mozilla Hacks](https://hacks.mozilla.org/2015/09/subresource-integrity-in-firefox-43/)
 * [The Register](http://www.theregister.co.uk/2015/06/04/new_firefox_chrome_sri_script_whip_to_foil_maninthemiddle_diddle/)
@@ -21,7 +22,7 @@
  * Firefox 43
 * CDNs
  * [BootstrapCDN](https://www.bootstrapcdn.com/)
- * [jsDelivr](http://jsdelivr.com/)
+ * [jsDelivr](https://www.jsdelivr.com/)
 * Frameworks and tools
  * [Broccoli](https://github.com/jonathanKingston/broccoli-sri-hash)
  * [Ember.js](https://github.com/jonathanKingston/ember-cli-sri)
