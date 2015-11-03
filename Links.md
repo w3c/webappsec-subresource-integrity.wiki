@@ -28,6 +28,7 @@
  * [Ember.js](https://github.com/jonathanKingston/ember-cli-sri)
  * [Node.js](https://github.com/neftaly/npm-sri-toolbox)
  * [SRIHash.org](https://srihash.org/)
+ * [Sprockets Rails](https://github.com/rails/sprockets-rails/tree/600f981fe79ff2d4179baf84bd18fac5acb58b5e#sri-support)
 * Sites
  * [GitHub](https://github.com)
 
