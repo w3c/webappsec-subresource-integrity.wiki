@@ -11,6 +11,7 @@
 # Presentations
 
 * [AusCERT](https://conference.auscert.org.au/francois-marier) (Gold Coast, Australia)
+* [DC612](https://marumari.github.io/sri-presentation/#/) (Minneapolis, USA)
 * [Libre Software Meetings](https://2015.rmll.info/securite-et-vie-privee-sur-le-web-en-2015?lang=en) (Beauvais, France)
 * [OWASP AppSec EU](http://owaspappseceurope2015.sched.org/event/7f6fec6cdd4c41c6ed1d7b1e634aa054?iframe=no&w=&sidebar=no&bg=no) (Amsterdam, Netherlands)
 * [OWASP New Zealand Day](https://www.owasp.org/index.php/OWASP_New_Zealand_Day_2015) (Auckland, New Zealand)
