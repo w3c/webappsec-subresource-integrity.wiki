@@ -34,13 +34,13 @@
 * Sites
  * [GitHub](https://github.com)
 
-# Tooling
+# Libraries & Webtools
 
-* [Website SRI Scanner](https://sritest.io)
 * [gulp-sri](https://www.npmjs.com/package/gulp-sri)
 * [grunt-sri](https://www.npmjs.com/package/grunt-sri)
-* [SRI Hash Generator (Mozilla)](https://www.srihash.org)
-* [SRI Hash Generator](https://report-uri.io/home/sri_hash)
+* [srihash.org](https://www.srihash.org)
+* [report-uri.io(https://report-uri.io/home/sri_hash)
+* [sritest.io](https://sritest.io)
 
 # Other groups
 
