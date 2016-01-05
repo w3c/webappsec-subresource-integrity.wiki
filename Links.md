@@ -34,6 +34,14 @@
 * Sites
  * [GitHub](https://github.com)
 
+# Tooling
+
+* [Website SRI Scanner](https://sritest.io)
+* [gulp-sri](https://www.npmjs.com/package/gulp-sri)
+* [grunt-sri](https://www.npmjs.com/package/grunt-sri)
+* [SRI Hash Generator (Mozilla)](https://www.srihash.org)
+* [SRI Hash Generator](https://report-uri.io/home/sri_hash)
+
 # Other groups
 
 * [W3C Privacy Interest Group](https://lists.w3.org/Archives/Public/public-privacy/2015AprJun/0023.html)
