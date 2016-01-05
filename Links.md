@@ -39,7 +39,7 @@
 * [gulp-sri](https://www.npmjs.com/package/gulp-sri)
 * [grunt-sri](https://www.npmjs.com/package/grunt-sri)
 * [srihash.org](https://www.srihash.org)
-* [report-uri.io(https://report-uri.io/home/sri_hash)
+* [report-uri.io](https://report-uri.io/home/sri_hash)
 * [sritest.io](https://sritest.io)
 
 # Other groups
