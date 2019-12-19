@@ -1,1 +1,0 @@
-https://platform.github.community/u/thartharkyee/notifications/mentions?mobile_view=0
