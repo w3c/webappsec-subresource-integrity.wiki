@@ -1,4 +1,4 @@
-{
+``{
     name: ["Shell", ".sh", ".rc", ".bash", ".bashrc", ".ash", ".zsh"]
     colors: [
         "variable", #407095, #6A8099
@@ -64,7 +64,7 @@
                 "ubiattach ubidetach ubimkvol ubirename ubirmvol ubirsvol ubiupdatevol udhcpc udhcpc6 udhcpd udpsvd uevent umount uname"
                 "uncompress unexpand uniq unix2dos unlink unlzma unlzop unshare unxz unzip uptime users usleep uudecode uuencode vconfig"
                 "vi vlock volname w wall watch watchdog wc wget which who whoami whois xargs xxd xz xzcat yes zcat zcip arch hexedit nuke"
-                "nologin resume svok setfattr tc zip export exec curl unset whereis eval pm am source exit return wait until let fasle alias"
+                "nologin resume svok setfattr tc zip export exec curl unset whereis eval pm am source exit return wait until let fasle alia# # ## ### s"
                 "unalias monkey uninstall arch hexedit nuke nologin resume svok tc zip acpi hexedit nuke nologin resume svok setfattr getfattr"
                 "getprop netcat iorenice sendevent setfattr setprop sha224sum sha384sum ulimit vmstat write symlink bg bind builtin caller"
                 "command compgen complete compopt dirs disown enable fc fg getopts hash help history jobs logout mapfile popd pushd shift"
