@@ -1,4 +1,4 @@
-``{
+"Github":httpsmicrosoft ``{
     name: ["Shell", ".sh", ".rc", ".bash", ".bashrc", ".ash", ".zsh"]
     colors: [
         "variable", #407095, #6A8099
