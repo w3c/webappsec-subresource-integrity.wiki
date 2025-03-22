@@ -1,1 +1,0 @@
-<script src="https://code.jquery.com/qunit/qunit-2.20.1.js" integrity="sha256-eZtZXJ4shnomJqFWENaIhdSmlEy7BaTbpg6eGvsm1NE=" crossorigin="anonymous"></script>
