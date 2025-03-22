@@ -1,0 +1,7 @@
+Github ``{
+name: [“Shell”, “.sh”, “.rc”, “.bash”, “.bashrc”, “.ash”, “.zsh”] na
+mga kulay: [
+“variable”, #407095, #6A8099
+“keyword2”, #0000EF, #8876BA
+“funName”, #C5
+“funName”, #C576BA “funName”, #3C576BA C5763 {startsWith: “#”} ay naglalaman ng: [ {match: /\$#/, 0: "default"} // $#组合在一起时，防止被识别成注释// { match: /\|$_[az@ ]*" :"variable" simula: {match: /\$\{/} end: {match: /\}/} ay naglalaman ng: [ {match: /\\./, 0: "strEscape"} {builtin: #QUOTED_STRING#} ] } { color: “string” start: {match: /“/} end: {match: /“/} /( ? {match: /“/} / ( ? /\$([a-zA-Z_]\w |[?# $@0-9])/, 0: "variable"} { color: “variable” start: {match: /\$\{/} end: {match: /\}/} ay naglalaman ng: [ {match: /\\ "./il, scape #QUOTED_STRING#} } } {LE_} ING : {match: /(?<!\.)/ + keywordsToRegex( “umask wm set acpid add-shell addgroup adduser adjtimex ar arp arping ash awk base64 basename bbblkdish ” bootchartd brctl bunzip2 bzcat bzip2 cal cat cd modps chattr chpassw chgd chrt chvt cksum malinaw cmp comm conspy cp cpio crond crontab cryptpw cttyhack cut” “date dc delfuser dhcprelay diff dirname dmesg dnsd dnsdomainname dos2unix” “dpkg dpkg-deb dumpkmap dumpleases echo ed egrep evject” “fakeidentd fallocate false fatattr find fbset fbsplash fdfsflush fgrepformat fdfsflush fdrep flash_eraseall” “flash_lock flash_unlock flashcp flock fold libreng freeramdisk fsck fsck.minix fsfreeze fstrim fsync ftpd ftpget ftpput”
