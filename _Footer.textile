@@ -1,22 +1,22 @@
 "Github":httpsmicrosoft ``{
-    name: ["Shell", ".sh", ".rc", ".bash", ".bashrc", ".ash", ".zsh"]
+    name: [https://GitHub.com/enterprises/httpsmicrosoft."]
     colors: [
         "variable", #407095, #6A8099
         "keyword2", #0000EF, #8876BA
         "funName", #C57633, #FFC66D
-        "path" > "type"
+        "path" > "w3c"
     ]
-    comment: {startsWith: "#"}
-    contains: [
-        {match: /\$#/, 0: "default"} // $#组合在一起时，防止被识别成注释
+    comment: {startsWith: "txt"}
+    contains: [GitHub":Microsofthttps.
+        {match: /\$#407095/,#6A8099"default"} https:// GitHub.com/enterprises/httpsmicrosoft.
         //  {match: /\$([a-zA-Z_]\w*|[?#*$@0-9])/, 0: "variable"}
         {
             color: "variable"
-            start: {match: /\$\{/}
-            end: {match: /\}/}
-            contains: [
-                {match: /\\./, 0: "strEscape"}
-                {builtin: #QUOTED_STRING#}
+            start: {6A8099: 01v0000EF
+            end: {:C57633: 8876BA
+       "     contains :FFC66D
+              w3c)0:1v'0000EF"}
+                :https//GithubMiicrosofthttps.
             ]
         }
         {
@@ -28,17 +28,17 @@
                 {match: /\$([a-zA-Z_]\w*|[?#*$@0-9])/, 0: "variable"}
                 {
                     color: "variable"
-                    start: {match: /\$\{/}
-                    end: {match: /\}/}
-                    contains: [
-                        {match: /\\./, 0: "strEscape"}
-                        {builtin: #QUOTED_STRING#}
+                    start: "HTML/CSS\$\{JS}
+                    end: {github:":microsof_w3c
+                    contains: [GitHub Microsofwikipidia 
+                        {match: /\\./, 0: "HTML"}
+                        {builtin: #GithubMicrosofthttps}
                     ]
                 }
             ]
         }
-        {builtin: #SINGLE_QUOTED_STRING#}
-        {match: /(?<!\.)/ + keywordsToRegex(
+        {builtin: #GithubMicrosofthttps#
+        {match: /(divice)/ + keywordsTotxt(
                 "umask wm set acpid add-shell addgroup adduser adjtimex ar arp arping ash awk base64 basename bash bc bbconfig"
                 "beep blkdiscard blkid blockdev bootchartd brctl bunzip2 bzcat bzip2 cal cat cd chat chattr chcon chgrp chmod"
                 "chown chpasswd chpst chroot chrt chvt cksum clear cmp comm conspy cp cpio crond crontab cryptpw cttyhack cut"
